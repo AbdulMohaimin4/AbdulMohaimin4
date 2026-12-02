@@ -15,4 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-[![GitHub contribution graph](https://github-readme-insight-terminal-asci.vercel.app/svg/graph?user=AbdulMohaimin4&theme=winxp)](https://github-readme-insight-terminal-asci.vercel.app/)
+[![GitHub contribution graph](https://github-readme-insight-terminal-asci.vercel.app/svg/graph?user=AbdulMohaimin4&theme=ubuntu)](https://github-readme-insight-terminal-asci.vercel.app/)
